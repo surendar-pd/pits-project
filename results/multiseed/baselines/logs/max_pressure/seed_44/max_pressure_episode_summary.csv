@@ -1,0 +1,2 @@
+episode,mean_reward,final_system_total_stopped,final_system_total_waiting_time,final_system_mean_waiting_time,final_system_mean_speed,final_agents_total_stopped,final_agents_total_accumulated_waiting_time,num_control_steps
+0,-0.00023958333333333343,2,5.0,0.125,11.024157577267829,2,46.0,120

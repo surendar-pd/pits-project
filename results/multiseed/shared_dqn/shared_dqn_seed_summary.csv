@@ -1,0 +1,9 @@
+metric,mean,std
+mean_reward,-0.0008614583333332998,0.0013188071834627038
+final_system_total_stopped,4.4,2.073644135332772
+final_system_total_waiting_time,126.2,255.38637395131323
+final_system_mean_waiting_time,2.7188010086218375,5.415055295964506
+final_system_mean_speed,10.09649646646508,0.7328939587057176
+final_agents_total_stopped,4.4,2.073644135332772
+final_agents_total_accumulated_waiting_time,165.4,253.21097922483537
+num_control_steps,120.0,0.0

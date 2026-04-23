@@ -1,0 +1,9 @@
+eclipse-sumo==1.26.0
+sumo-rl==1.4.5
+stable-baselines3==2.7.1
+gymnasium==1.2.3
+pandas==3.0.1
+matplotlib==3.10.8
+seaborn==0.13.2
+pettingzoo==1.25.0
+supersuit==3.10.0
